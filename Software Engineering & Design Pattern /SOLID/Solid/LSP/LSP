@@ -1,0 +1,7 @@
+Liskov Substitution Principle
+derived classes should be able to replace
+their base class without breaking the program's functionality
+- A child class should behave as expected when used in place of its parent.
+- A child class should not remove or break the behavior promised by its parent.
+- Don't force a child class to implement behavior it cannot support.
+- Design inheritance based on actual behavior, not just real-world relationships.
