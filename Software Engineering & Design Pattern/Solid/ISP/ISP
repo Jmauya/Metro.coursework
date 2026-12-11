@@ -1,0 +1,7 @@
+Interface Segregation Principle
+
+Don't force a class to implement methods it doesn't need.
+- Avoid creating one large interface with many unrelated methods.
+- Divide large interfaces into smaller, focused interfaces.
+- A class should only implement the interfaces relevant to its behavior.
+- This avoids unnecessary or meaningless methods.

@@ -1,0 +1,8 @@
+Dependency Inversion Principle
+Depend on abstractions (interfaces), not directly on concrete classes.
+- High-level classes should not depend directly on specific low-level classes.
+- Both should depend on an abstraction, usually an interface.
+- Avoid creating specific dependency objects directly inside a class
+  when they need to be interchangeable.
+- Pass dependencies from outside, such as through a constructor.
+- This makes it easier to replace one implementation with another.
