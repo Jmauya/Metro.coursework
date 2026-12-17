@@ -1,0 +1,9 @@
+Single Responsibility Principle
+
+One class should have one main responsibility.
+
+- A class should focus on doing one particular job.
+- Don't put unrelated tasks into the same class.
+- If a class handles too many things,
+  changes in one task may affect the others.
+- Divide responsibilities into separate classes.
